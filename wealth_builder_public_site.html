@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827">
+<title>Wealth Builder — Find Your Direction</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#18263a;--gold:#f4c45e;--text:#f5f7fb;--muted:#a9b5c7;--line:#2a3a50;--green:#63d6a3}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#24334b 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:22px}.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0 22px}.brand{font-weight:900;letter-spacing:1.5px;color:var(--gold)}.tag{font-size:12px;color:var(--green);border:1px solid #2d7158;padding:4px 9px;border-radius:30px}
+.hero{padding:38px 28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(120deg,#1a2a40,#111b2c);overflow:hidden}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(34px,7vw,60px);line-height:1.03;margin:12px 0}.hero p{color:var(--muted);max-width:600px}.btn{border:0;background:var(--gold);color:#172033;font-weight:800;border-radius:12px;padding:12px 17px;cursor:pointer}.btn.secondary{background:#24344b;color:var(--text);border:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}.card h3{margin:5px 0 7px}.muted{color:var(--muted)}.section{margin:30px 0}.section h2{font-size:25px;margin-bottom:6px}.progress{height:10px;border-radius:20px;background:#26354a;overflow:hidden}.bar{height:100%;width:0;background:var(--green);transition:width .2s}.task{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line)}input[type=checkbox]{accent-color:var(--green);margin-top:5px;width:18px;height:18px}.question{padding:14px 0;border-bottom:1px solid var(--line)}.question strong{display:block;margin-bottom:8px}.options{display:grid;gap:8px}.options label{background:var(--panel2);border:1px solid var(--line);padding:10px 12px;border-radius:11px;cursor:pointer}.options input{accent-color:var(--gold);margin-right:8px}.result{border:1px solid #80652c;background:#292719;border-radius:14px;padding:15px;margin-top:15px;display:none}.pill{display:inline-block;color:var(--gold);background:#3b321e;border-radius:30px;padding:3px 9px;font-size:12px}.footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:13px}
+@media(max-width:560px){.wrap{padding:14px}.hero{padding:26px 20px}.nav{align-items:flex-start}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="nav"><div class="brand">✦ WEALTH BUILDER</div><div class="tag">YOUR GROWTH JOURNEY</div></header>
+<section class="hero"><div class="eyebrow">PROJECT · FIND YOUR DIRECTION</div><h1>Discover your potential.<br><span style="color:var(--gold)">Build your future.</span></h1><p>A practical space to explore your interests, test new skills, and find a direction through real experience—not guesswork.</p><button class="btn" onclick="document.querySelector('#discovery').scrollIntoView({behavior:'smooth'})">Start discovering →</button></section>
+<section class="section"><h2>Your four growth areas</h2><p class="muted">Explore one step at a time. You don't need to have everything figured out today.</p>
+<div class="grid">
+<article class="card"><div>🧠</div><h3>Talent Discovery</h3><p class="muted">Notice what interests you and what kinds of problems you enjoy solving.</p></article>
+<article class="card"><div>🎯</div><h3>Personal Goals</h3><p class="muted">Turn broad ambitions into small, realistic next steps.</p></article>
+<article class="card"><div>📚</div><h3>Learning Hub</h3><p class="muted">Build foundations in money, communication, business, and technology.</p></article>
+<article class="card"><div>📈</div><h3>Progress Tracker</h3><p class="muted">Keep track of experiments and lessons you complete.</p></article>
+</div></section>
+<section class="section" id="discovery"><h2>🧭 Quick interest check</h2><p class="muted">Choose the option that sounds most interesting today. This is a starting point, not a test or a label.</p>
+<form id="quiz">
+<div class="question"><strong>1. Which challenge would you enjoy trying?</strong><div class="options">
+<label><input type="radio" name="q1" value="builder">Making a useful website, app, or tool</label>
+<label><input type="radio" name="q1" value="business">Thinking of a product or service people need</label>
+<label><input type="radio" name="q1" value="creative">Designing or creating something original</label>
+<label><input type="radio" name="q1" value="people">Explaining an idea or helping someone learn</label></div></div>
+<div class="question"><strong>2. What do you most want to understand?</strong><div class="options">
+<label><input type="radio" name="q2" value="builder">How technology and AI work</label>
+<label><input type="radio" name="q2" value="business">How businesses solve problems and earn revenue</label>
+<label><input type="radio" name="q2" value="creative">How design and stories affect people</label>
+<label><input type="radio" name="q2" value="people">How people think, communicate, and make decisions</label></div></div>
+<div class="question"><strong>3. Which activity would you try for 30 minutes?</strong><div class="options">
+<label><input type="radio" name="q3" value="builder">Build a simple digital project</label>
+<label><input type="radio" name="q3" value="business">Plan a small business idea</label>
+<label><input type="radio" name="q3" value="creative">Create a poster, video, or visual concept</label>
+<label><input type="radio" name="q3" value="people">Prepare a short lesson or presentation</label></div></div>
+<button class="btn" type="submit">Show my exploration starting point</button>
+</form><div class="result" id="result" aria-live="polite"></div></section>
+<section class="section"><h2>🗺️ Six-month roadmap</h2><div class="grid">
+<div class="card"><span class="pill">MONTH 1</span><h3>Self-discovery</h3><p class="muted">Notice your interests, strengths, values, and curiosity.</p></div>
+<div class="card"><span class="pill">MONTH 2</span><h3>Explore fields</h3><p class="muted">Sample business, tech, creative work, and communication.</p></div>
+<div class="card"><span class="pill">MONTH 3</span><h3>Skill experiments</h3><p class="muted">Try small activities and record what you enjoy.</p></div>
+<div class="card"><span class="pill">MONTH 4</span><h3>Practice</h3><p class="muted">Choose two promising skills and practice consistently.</p></div>
+<div class="card"><span class="pill">MONTH 5</span><h3>Make a project</h3><p class="muted">Create something useful and ask for feedback.</p></div>
+<div class="card"><span class="pill">MONTH 6</span><h3>Choose a direction</h3><p class="muted">Review your experience and choose your next learning path.</p></div>
+</div></section>
+<section class="section"><h2>✅ Week 1 progress</h2><p class="muted">Your checklist is saved in this browser on this device.</p><div class="progress"><div class="bar" id="bar"></div></div><p id="count" class="muted">0 of 7 completed</p><div class="card" id="tasks">
+<label class="task"><input type="checkbox">Write down five things I'm curious about.</label>
+<label class="task"><input type="checkbox">List three activities I enjoy learning or doing.</label>
+<label class="task"><input type="checkbox">Ask someone I trust what strengths they notice in me.</label>
+<label class="task"><input type="checkbox">Try one beginner activity in a new field.</label>
+<label class="task"><input type="checkbox">Write what felt easy, difficult, or interesting.</label>
+<label class="task"><input type="checkbox">Learn the basics of income, expenses, and saving.</label>
+<label class="task"><input type="checkbox">Choose one small goal for next week.</label>
+</div></section>
+<footer class="footer">WEALTH BUILDER · Learn steadily. Experiment safely. Build useful skills.<br>Educational resource only. Your interests and abilities can grow and change over time.</footer>
+</main>
+<script>
+const boxes=[...document.querySelectorAll('#tasks input')],key='wealthBuilderWeek1';
+try{const saved=JSON.parse(localStorage.getItem(key)||'[]');boxes.forEach((b,i)=>b.checked=!!saved[i])}catch(e){}
+function update(){const n=boxes.filter(b=>b.checked).length;document.querySelector('#bar').style.width=(n/boxes.length*100)+'%';document.querySelector('#count').textContent=`${n} of ${boxes.length} completed`;try{localStorage.setItem(key,JSON.stringify(boxes.map(b=>b.checked)))}catch(e){}}
+boxes.forEach(b=>b.addEventListener('change',update));update();
+document.querySelector('#quiz').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.target),scores={builder:0,business:0,creative:0,people:0};for(let i=1;i<=3;i++){const v=data.get('q'+i);if(!v){alert('Please answer all three questions first.');return;}scores[v]++}const names={builder:'Technology & building',business:'Business & problem-solving',creative:'Creative work & design',people:'Communication & helping others'};const top=Object.keys(scores).sort((a,b)=>scores[b]-scores[a]);const result=document.querySelector('#result');result.style.display='block';result.innerHTML='<strong>Your exploration starting point: '+names[top[0]]+'</strong><p>This is only a clue based on your current interests. Try a small activity in this area, then compare it with another field. A quiz cannot determine your talent on its own.</p>';result.scrollIntoView({behavior:'smooth',block:'nearest'});});
+</script></body></html>
